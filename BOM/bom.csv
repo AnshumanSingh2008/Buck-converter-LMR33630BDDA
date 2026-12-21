@@ -1,0 +1,17 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Datasheet
+cboot1,1,100nf 100v x7r,,,https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/08/C106243.pdf
+chf1,1,220nf,,,https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM31MR72A224KA37-01A-EN_PDF_CERAMICCAPACITORSMD
+"Cin1,Cin2",2,10uf,,,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC_2512.pdf
+"Cout1,Cout2",2,47uf,,,
+Cvcc1,1,1uf,,,https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/08/C5370002.pdf
+C_bulk1,1,C_Polarized,DNP,,
+Fuse1,1,0452005.MRL,,,https://robu-prod-media.s3.ap-south-1.amazonaws.com/products/attachments/C7UR0F25SqjiZ6oj4Ov7Sudz9g0g5J4TdpwQoCA6.pdf
+"i/p1,o/p1",2,Screw_Terminal_01x02,,,
+l1,1,6r8,,,https://www.bourns.com/docs/Product-Datasheets/SRN8040TA.pdf
+mos1,1,IRF4905STRLPBF,,,https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/05/C2620.pdf
+Rb1,1,1.05kohm,,,
+Rt1,1,22.1kohm,,,
+trimpot1,1,10kohm,,,
+u1,1,LMR33630BDDA,,,http://www.ti.com/lit/ds/symlink/lmr33630.pdf
+z1,1,breakdown-12v,,,https://www.onsemi.com/pdf/datasheet/1n4736at-d.pdf
+z_r1,1,47k,,,
