@@ -6,6 +6,10 @@ The project focuses on power electronics, PCB design, input protection, thermal 
 
 **Project status:** PCB design completed. Hardware assembly and testing pending.
 
+<img width="1342" height="790" alt="Screenshot 2026-11-27 183131" src="https://github.com/user-attachments/assets/27c60c52-f38b-41bc-9d2a-a62123bca4d6" />
+
+
+
 ## Specifications
 
 | Parameter | Specification |
